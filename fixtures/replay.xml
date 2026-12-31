@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:ev="urn:event-mvp"><channel>
+<title>本地合成测试源 · 不代表新闻事实</title>
+<item><guid isPermaLink="false">cuba-input</guid><title>用户测试输入：「特朗普打古巴」</title><category>geopolitics</category><ev:claim>cuba-action</ev:claim><ev:origin>user-input</ev:origin></item>
+<item><guid isPermaLink="false">cuba-copy</guid><title>测试转载：古巴相关军事行动说法待核</title><category>geopolitics</category><ev:claim>cuba-action</ev:claim><ev:origin>user-input</ev:origin></item>
+<item><guid isPermaLink="false">personal-input</guid><title>用户测试输入：有关黄仁勋私人关系的未经证实说法</title><category>private-allegation</category><ev:claim>personal-claim</ev:claim><ev:origin>user-input</ev:origin></item>
+<item><guid isPermaLink="false">personal-copy</guid><title>测试转载：同一私人关系传闻</title><category>private-allegation</category><ev:claim>personal-claim</ev:claim><ev:origin>user-input</ev:origin></item>
+</channel></rss>
